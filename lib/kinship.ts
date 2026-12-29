@@ -267,7 +267,7 @@ const EN: KinWords = {
  * The words each language has for relatives. A language not listed names relatives in English until its own table is added here:
  * fill in a `KinWords` (lib/kinship-words.ts), with the side-specific uncle and aunt where the language has them.
  */
-export const KINSHIP_WORDS: Partial<Record<Lang, KinWords | null>> = { ru: RU, en: EN, es: ES, ca: CA, gu: GU, "gujlish": GUJLISH }
+export const KINSHIP_WORDS: Partial<Record<Lang, KinWords | null>> = { ru: RU, en: EN, es: ES, ca: CA, gu: GU, "gu-Latn": GU_LATN }
 const WORDS = KINSHIP_WORDS
 
 /** "ваш прадед" / "ваша бабушка" / "your great-grandfather". */
